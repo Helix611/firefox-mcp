@@ -16,7 +16,7 @@ function setStatus(text, connected = false) {
   status = text;
   browser.browserAction.setBadgeText({ text: connected ? "ON" : "" });
   browser.browserAction.setBadgeBackgroundColor({ color: "#2e7d32" });
-  browser.browserAction.setTitle({ title: `Firefox MCP: ${text}` });
+  browser.browserAction.setTitle({ title: `MCP Bridge: ${text}` });
 }
 
 async function hmac(token, text) {
