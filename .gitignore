@@ -1,0 +1,10 @@
+node_modules/
+.firefox-mcp/
+token
+*.token
+.env
+.env.*
+*.log
+web-ext-artifacts/
+*.xpi
+.claude/

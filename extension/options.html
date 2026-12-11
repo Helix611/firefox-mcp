@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Firefox MCP — настройки</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 34rem; margin: 3rem auto; padding: 0 1rem; }
+    label { display: block; margin: 1rem 0; }
+    input[type=password], input[type=number] { display: block; width: 100%; box-sizing: border-box; padding: .4rem; font: inherit; }
+    button { font: inherit; padding: .4rem 1.2rem; }
+    @media (prefers-color-scheme: dark) { body { background: #1c1b22; color: #fbfbfe; } }
+  </style>
+</head>
+<body>
+  <h1>Firefox MCP</h1>
+  <p>Состояние: <strong id="status">…</strong></p>
+  <form id="form">
+    <label>Секретный токен (команда <code>npm run token</code> копирует его в буфер)
+      <input id="token" type="password" autocomplete="off">
+    </label>
+    <label>Порт
+      <input id="port" type="number" min="1024" max="65535">
+    </label>
+    <label><input id="enabled" type="checkbox"> Разрешить управление браузером</label>
+    <button type="submit">Сохранить</button>
+  </form>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "firefox-mcp",
+  "version": "0.1.0",
+  "description": "MCP server and Firefox extension that let an AI assistant work in your own Firefox",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "firefox-mcp": "server/src/index.js"
+  },
+  "scripts": {
+    "start": "node server/src/index.js",
+    "token": "node server/src/token.js",
+    "test": "node --test test/server.test.js test/content.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "jsdom": "^27.0.0"
+  }
+}
