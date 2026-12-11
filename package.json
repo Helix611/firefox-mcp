@@ -10,6 +10,7 @@
   "scripts": {
     "start": "node server/src/index.js",
     "token": "node server/src/token.js",
+    "pack": "npx --yes web-ext@10 build --source-dir extension --artifacts-dir web-ext-artifacts --overwrite-dest",
     "test": "node --test test/server.test.js test/content.test.js"
   },
   "engines": {
